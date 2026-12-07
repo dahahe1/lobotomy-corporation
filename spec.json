@@ -1,0 +1,12 @@
+{
+  "repo": "dahahe1/lobotomy-corporation",
+  "tagPrefix": "s",
+  "sources": [ { "github": "Reeyuki/lobcorp", "ref": "main" } ],
+  "patch": {
+    "index.html": [
+      ["const cdn = 'https://cdn.jsdelivr.net/gh/Reeyuki/lobcorp@main/Build/';", "const cdn = 'Build/';"]
+    ]
+  },
+  "pages": ["index.html"],
+  "home": ["^Build/[^/]+\\.(js|json)$"]
+}
